@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# k6 output files (if you ever use --out)
+*.json
+*.csv
+results/
+summary.html
+
+# Environment
+.env
+.env.local
+
+# Node (in case you ever add package.json later)
+node_modules/
+npm-debug.log*
